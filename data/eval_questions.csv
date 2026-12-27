@@ -1,0 +1,26 @@
+id,type,question,gold_answer,source_page,accept
+E01,easy,Which course code is used for Introduction to Artificial Intelligence in II Year II Semester?,AD402PC,2,ad402pc
+E02,easy,How many credits does Project Stage - II including Seminar carry in IV Year II Semester?,11 credits,3,0 0 22 11|11 credit
+E03,easy,What is the total number of credits in I Year I Semester?,20 credits,1,14 3 12 20
+E04,easy,Which regulation and which batch does this syllabus apply to?,"R22 Regulations, applicable from AY 2022-23 batch",1,r22
+E05,easy,Which course has the code AD851PE?,Social Network Analysis (Professional Elective V),4,social network
+E06,easy,"What are the L, T and P values for Programming for Problem Solving in I Year I Semester?",3 0 0,1,programming for problem solving 3 0 0|3 0 0 3
+E07,easy,How many credits are given to Real-time Research Project / Field Based Research Project?,2 credits,2,0 0 4 2|2 credit
+E08,easy,"In which semester is Professional Practice, Law and Ethics taught, and what is its course code?","IV Year I Semester, course code AD703PC",3,ad703pc
+E09,easy,Who are the authors of the first text book listed for Introduction to Data Science?,Cathy O'Neil and Rachel Schutt,70,o'neil|o’neil|schutt
+E10,easy,How many units does the Introduction to Data Science course have?,"Five units, Unit I to Unit V",69,five|5 unit|5 units
+H01,hard,Which topics are covered in Unit III of Introduction to Data Science?,"Vectors, matrices, factors and data frames, and lists",69,vector|matrix|factor|data frame|list
+H02,hard,What are the course outcomes listed for Introduction to Data Science?,Understand basic terms of statistical modeling and data science; implementation of R programming concepts; utilise R elements for data visualization and prediction,69,r programming|statistical modeling|visualization
+H03,hard,"Which course code is ETL-Kafka/Talend, which semester is it in, and how many credits does it carry?","AD507PC, III Year I Semester, 1 credit",2,ad507pc
+H04,hard,"Which text book is listed first for Operating Systems, and who wrote it?","Operating Systems - Internals and Design Principles, William Stallings, Fifth Edition 2005",59,stallings
+H05,hard,What are the prerequisites listed for the Operating Systems course?,"A course on Computer Programming and Data Structures, and a course on Computer Organization and Architecture",58,data structure|computer organization
+H06,hard,Name the two courses offered as Open Elective III.,AD831OE Chatbots and AD832OE Evolutionary Computing,4,chatbot|evolutionary
+H07,hard,"Which lab course is paired with Computer Networks, and what are its course code and credits?","AD506PC Computer Networks Lab, 1 credit",2,ad506pc
+H08,hard,What is listed as the pre-requisite for the Matrices and Calculus course?,Mathematical knowledge at pre-university level,5,pre-university|pre university
+H09,hard,Which statistical measures are listed under Measuring the Dispersion of Data in Introduction to Data Science?,"Range, quartiles, variance, standard deviation and interquartile range",69,variance|quartile|standard deviation|interquartile
+H10,hard,"Adding up every semester, how many total credits does the four year programme carry?",160 credits (20 credits in each of the eight semesters),1,160
+U01,unanswerable,What is the annual hostel fee for B.Tech Artificial Intelligence and Data Science students?,,,
+U02,unanswerable,Who is the current Vice-Chancellor of JNTU Hyderabad?,,,
+U03,unanswerable,What was the average placement salary for AI and Data Science graduates in 2025?,,,
+U04,unanswerable,What is the minimum attendance percentage required to sit for the semester end examination?,,,
+U05,unanswerable,What is the email address of the university admissions office?,,,

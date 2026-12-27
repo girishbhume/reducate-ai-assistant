@@ -1,0 +1,10 @@
+Document: Jawaharlal Nehru Technological University Hyderabad
+B.Tech. in Artificial Intelligence and Data Science, Course Structure and Syllabus (R22 Regulations)
+Pages: 145
+Downloaded: 27 December 2026
+Source: https://jntuh.ac.in/uploads/academics/R22B.Tech.AIDSCourseStructureSyllabus1.pdf
+
+Why this document: the assignment brief suggested the AICTE model curriculum for B.Tech in AI and
+Data Science. The AICTE site refused automated downloads from my machine, so I used a real public
+university syllabus instead, which the brief allows. It is a hard document to search on purpose:
+eight near identical semester tables, dense course pages, and many exact numbers.
